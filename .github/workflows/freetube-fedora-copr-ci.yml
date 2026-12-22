@@ -122,5 +122,5 @@ jobs:
           git config user.name $GIT_USER
           git config user.email ecto1@duck.com
           git add $GITHUB_WORKSPACE/.pkgcheck.yml
-          git commit --allow-empty -m "[DeltaCopy/fretube-fedora-copr-ci]: Update .pkgcheck"
+          git commit --allow-empty -m "[FreeTube Fedora COPR CI]: Update .pkgcheck"
           git push --force -v
