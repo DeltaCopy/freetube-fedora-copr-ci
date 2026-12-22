@@ -1,7 +1,7 @@
 package:
     name: freetube
     type: copr
-    url: https://copr.fedorainfracloud.org/coprs/deltacopy/darkly
+    url: https://copr.fedorainfracloud.org/coprs/deltacopy/freetube
     source: https://github.com/FreeTubeApp/FreeTube/archive/refs/tags/v$version-beta.tar.gz
     version: $version-beta
     update-required: $update-required
