@@ -5,4 +5,4 @@ package:
     source: https://github.com/FreeTubeApp/FreeTube/archive/refs/tags/v0.26.1-beta.tar.gz
     version: 0.26.1-beta
     update-required: false
-    last-checked: 2026-12-24 03:53:15
+    last-checked: 2026-12-25 03:39:19
